@@ -26,6 +26,7 @@ logging.basicConfig(
 logger = logging.getLogger(app_name)
 
 
+
 class NamesWrapper(BaseModel):
     names: dict[str, list[str]]
 
